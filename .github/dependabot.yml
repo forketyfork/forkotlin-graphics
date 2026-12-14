@@ -11,10 +11,10 @@ updates:
         patterns:
           - "*"
     ignore:
-      # CodeQL does not support Kotlin >= 2.3.20 yet (KotlinVersionTooRecentError).
-      # Remove this ignore rule once CodeQL releases support for 2.3.20.
+      # CodeQL does not support Kotlin >= 2.5.0 yet (KotlinVersionTooRecentError).
+      # See https://github.com/github/codeql/issues/23167.
       - dependency-name: "jvm"
-        versions: [">= 2.3.20"]
+        versions: [">= 2.5.0"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
